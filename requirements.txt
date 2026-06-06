@@ -1,0 +1,7 @@
+# E-Commerce Recommendation Engine
+#
+# This project is built entirely from scratch using pure Data Structures 
+# and Algorithms to demonstrate core backend engineering fundamentals. 
+# 
+# It relies strictly on Python's standard libraries (heapq, typing, sys, collections).
+# ZERO external dependencies or Machine Learning libraries are required.
